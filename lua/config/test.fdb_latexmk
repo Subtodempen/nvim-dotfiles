@@ -1,0 +1,16 @@
+# Fdb version 4
+["pdflatex"] 1762948546.48543 "test.tex" "test.pdf" "test" 1762948546.56404 0
+  "/usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1755987285 35752 024fb6c41858982481f6968b5fc26508 ""
+  "/usr/share/texmf-dist/tex/latex/base/article.cls" 1755987285 20144 63d8bacaf52e5abf4db3bc322373e1d4 ""
+  "/usr/share/texmf-dist/tex/latex/base/size10.clo" 1755987285 8448 5cf247d4bd0c7d5d711bbbdf111fae2e ""
+  "/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1755987285 29785 9f93ab201fe5dd053afcc6c1bcf7d266 ""
+  "/usr/share/texmf-dist/web2c/texmf.cnf" 1755987285 42087 b0f9697c952c8f5a8eede4134282cb0d ""
+  "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1762948326 27758 38728abbce47239bb9c148cdc8c9e373 ""
+  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1762948455 2008252 9e2ed78a5711c93a274c8db79ef1429d ""
+  "test.aux" 1762948546.55369 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "test.tex" 1762948546.34677 173 548017b474aea234a47863974a296b50 ""
+  (generated)
+  "test.aux"
+  "test.log"
+  "test.pdf"
+  (rewritten before read)
